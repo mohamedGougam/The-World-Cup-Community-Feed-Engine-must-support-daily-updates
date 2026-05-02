@@ -17,6 +17,11 @@ export const metadata: Metadata = {
   title: "Kawn National Team Community Feed Engine",
   description:
     "Automated national team fan content: daily drafts, approvals, and Kawn publishing.",
+  icons: {
+    icon: [{ url: "/kawn-logo.svg", type: "image/svg+xml" }],
+    shortcut: "/kawn-logo.svg",
+    apple: "/kawn-logo.svg",
+  },
 };
 
 export default function RootLayout({
@@ -28,8 +33,10 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
-      <body className="min-h-full">
+      {/* Browser extensions (e.g. Grammarly) mutate <body>; suppress known mismatch. */}
+      <body className="min-h-full" suppressHydrationWarning>
         <Shell>{children}</Shell>
       </body>
     </html>

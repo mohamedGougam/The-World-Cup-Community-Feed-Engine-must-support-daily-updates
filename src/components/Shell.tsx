@@ -17,7 +17,17 @@ export function Shell({ children }: { children: React.ReactNode }) {
     <div className="min-h-full flex flex-col bg-slate-50 text-slate-900">
       <header className="bg-[#0b1f33] text-white shadow-sm">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
-          <div>
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+            {/* Static file: must live at public/kawn-logo.svg (commit this file to git). */}
+            <img
+              src="/kawn-logo.svg"
+              alt="Kawn"
+              width={160}
+              height={40}
+              fetchPriority="high"
+              className="h-9 w-auto max-w-[200px] shrink-0 object-contain object-left"
+            />
+            <div>
             <div className="text-xs font-medium uppercase tracking-wide text-orange-300">
               Kawn
             </div>
@@ -27,6 +37,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
             <p className="text-sm text-slate-300">
               Daily fan content, approvals, and publishing
             </p>
+            </div>
           </div>
           <nav className="flex flex-wrap gap-2">
             {nav.map((item) => {
