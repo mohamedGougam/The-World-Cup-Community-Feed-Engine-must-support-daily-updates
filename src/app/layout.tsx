@@ -18,9 +18,9 @@ export const metadata: Metadata = {
   description:
     "Automated national team fan content: daily drafts, approvals, and Kawn publishing.",
   icons: {
-    icon: [{ url: "/kawn-logo.svg", type: "image/svg+xml" }],
-    shortcut: "/kawn-logo.svg",
-    apple: "/kawn-logo.svg",
+    icon: [{ url: "/kawn-logo.jpg", type: "image/jpeg" }],
+    shortcut: "/kawn-logo.jpg",
+    apple: "/kawn-logo.jpg",
   },
 };
 

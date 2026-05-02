@@ -18,9 +18,9 @@ export function Shell({ children }: { children: React.ReactNode }) {
       <header className="bg-[#0b1f33] text-white shadow-sm">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
-            {/* Static file: must live at public/kawn-logo.svg (commit this file to git). */}
+            {/* Logo asset in public/ (JPEG/PNG/SVG); file was mislabeled .svg when it is raster. */}
             <img
-              src="/kawn-logo.svg"
+              src="/kawn-logo.jpg"
               alt="Kawn"
               width={160}
               height={40}
